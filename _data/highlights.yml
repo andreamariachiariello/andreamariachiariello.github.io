@@ -1,17 +1,24 @@
-- title: "Multiscale modelling of chromatin 4D organization in SARS-CoV-2 infected cells"
-  theme: disease
-  url: https://doi.org/10.1038/s41467-024-48370-6
-  meta: "Nature Communications 15, 4014 (2024)"
-  question: "How does SARS-CoV-2 infection affect chromosome organization?"
-
 - title: "West Nile virus outbreak in Italy modelled with the quantum Game of Life"
   theme: epidemics
   url: https://arxiv.org/abs/2606.20489
   meta: "arXiv:2606.20489 (preprint) (2026)"
   question: "Can cellular automata describe observed epidemic waves?"
 
+- title: "Accurate forecasting of the 2026 West Nile virus epidemic in Italy through mathematical modelling"
+  theme: epidemics
+  url: https://doi.org/10.1016/j.jinf.2026.106894
+  meta: "Journal of Infection 93, 106894 (2026)"
+  question: "Is it possible make accurate real time forsecasting of epidemic vector-borne waves?"
+
 - title: "Comparative modelling of large-scale 3D genome re-arrangements in different viral infections"
   theme: disease
   url: https://doi.org/10.1038/s41540-026-00822-z
   meta: "npj Systems Biology and Applications (2026)"
   question: "How do different viral infections reshape large-scale genome organization?"
+
+- title: "Multiscale modelling of chromatin 4D organization in SARS-CoV-2 infected cells"
+  theme: disease
+  url: https://doi.org/10.1038/s41467-024-48370-6
+  meta: "Nature Communications 15, 4014 (2024)"
+  question: "How does SARS-CoV-2 infection affect chromosome organization?"
+
