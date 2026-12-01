@@ -10,7 +10,10 @@ author_profile: true
 Department of Physics “Ettore Pancini”  
 University of Naples Federico II, Italy
 
-Research in theoretical physics and computational biology, with interests in genome organization, polymer physics and complex biological systems.
+Research in theoretical physics, complexity and computational biology, with focus on genome organization, polymer physics and complex biological systems.
+
+## Current Position
+**Assistant Professor in Theoretical Physics, Mathematical Models and Applications, Physics Department "E. Pancini", University of Naples Federico II** 
 
 ## Education
 
