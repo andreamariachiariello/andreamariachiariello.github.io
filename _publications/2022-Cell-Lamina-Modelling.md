@@ -13,4 +13,4 @@ author_profile: true
 
 Polymer models and simulations of lamina-associated chromatin regions.
 
-[Read the article or preprint](https://10.1016/j.cell.2022.09.006).
+[Read the article or preprint](https://doi.org/10.1016/j.cell.2022.09.006).
