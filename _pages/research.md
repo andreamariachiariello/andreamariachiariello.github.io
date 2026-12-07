@@ -4,7 +4,7 @@ permalink: /research/
 author_profile: true
 ---
 
-I use theoretical models and computer simulations to connect physical mechanisms with biological observations.
+I use computational models and physics theories to connect physical mechanisms with biological observations.
 
 The timeline below shows the selected papers currently listed on this website.
 
@@ -21,7 +21,7 @@ Chromosome folding brings distant genomic regions into contact. My approach uses
 {% include section-head.html title="Chromatin structure in health and disease" target="disease" %}
 <div id="disease" class="section-body prose" markdown="1">
 
-Genetic rearrangements and viral infections can change chromosome organization. I investigate these changes through physical models of chromatin, including work on structural variants and on the organization and dynamics of the host genome during SARS-CoV-2 infection.
+Genetic rearrangements and viral infections can change chromosome organization. I investigate these changes through physical models of chromatin, including work on structural variants and on the organization and dynamics of the host genome during SARS-CoV-2 or Avian Influenza infections.
 
 [Selected publications](/publications/?theme=disease)
 </div>
@@ -29,7 +29,7 @@ Genetic rearrangements and viral infections can change chromosome organization. 
 {% include section-head.html title="Epidemic modelling and GoL approach" target="epidemics" %}
 <div id="epidemics" class="section-body prose" markdown="1">
 
-My research also explores computational models of epidemic dynamics. Recent work applies a quantum Game of Life approach to West Nile virus outbreak data in Italy. The corresponding preprint is listed separately from peer-reviewed journal articles.
+My research also explores computational models of epidemic dynamics. Recent work applies a quantum Game of Life approach to West Nile virus outbreak data in Italy and Dengue virus in Latin American countries as well as real time prediction of epidemics evolution.
 
-[Preprint](/publications/?theme=epidemics)
+[Selected publications](/publications/?theme=epidemics)
 </div>
