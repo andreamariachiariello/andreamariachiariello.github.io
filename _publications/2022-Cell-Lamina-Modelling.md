@@ -4,7 +4,7 @@ date: "2022-09-29"
 authors: "Alessa R Ringel, Quentin Szabo, Andrea M Chiariello, Konrad Chudzik,..., Stefan Mundlos, Michael I Robson"
 venue: "Cell 185, 3689-3704. e21"
 venue_short: "Cell"
-paperurl: "https://10.1016/j.cell.2022.09.006"
+paperurl: "https://doi.org/10.1016/j.cell.2022.09.006"
 theme: ["genome"]
 collection: "publications"
 permalink: "/publication/2022-lamina-modelling/"
