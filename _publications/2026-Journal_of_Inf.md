@@ -11,6 +11,6 @@ permalink: "/publication/2026-west-nile-forecast-Italy-2026/"
 author_profile: true
 ---
 
-A Game of Life approach is applied to West Nile virus outbreak data from Italy. This entry refers to the preprint; no journal publication is claimed.
+A Game of Life approach is applied to West Nile virus outbreak data from Italy.
 
 [Read the article or preprint](https://doi.org/10.1016/j.jinf.2026.106894).
