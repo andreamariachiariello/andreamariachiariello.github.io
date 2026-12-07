@@ -13,4 +13,4 @@ author_profile: true
 
 A Game of Life approach is applied to West Nile virus outbreak data from Italy. This entry refers to the preprint; no journal publication is claimed.
 
-[Read the article or preprint](https://www.journalofinfection.com/article/S0163-4453(26)00220-3/fulltext).
+[Read the article or preprint](https://doi.org/10.1016/j.jinf.2026.106894).
