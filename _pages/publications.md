@@ -7,7 +7,7 @@ author_profile: true
 
 {% include base_path %}
 
-This page contains a **selected bibliography**, currently four papers and preprints. For a broader publication record, see [Google Scholar]({{ site.author.googlescholar }}) and [ORCID]({{ site.author.orcid }}).
+This page contains a **selected bibliography**, including the most relevant and recent papers. For the entire publication record, see [Google Scholar]({{ site.author.googlescholar }}) and [ORCID]({{ site.author.orcid }}).
 
 The collaboration network and the counts below use only these selected entries. Paper nodes are coloured by research area; coauthor size reflects the number of included papers.
 
