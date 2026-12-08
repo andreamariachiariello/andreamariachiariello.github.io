@@ -10,7 +10,7 @@ The timeline below shows the selected papers currently listed on this website.
 
 {% include research-timeline.html %}
 
-{% include section-head.html title="Genome organization and regulation" target="genome" %}
+{% include section-head.html title="Genome organization and physical processes in cells" target="genome" %}
 <div id="genome" class="section-body prose" markdown="1">
 
 Chromosome folding brings distant genomic regions into contact. My approach uses computational models and molecular dynamics simulations to investigate how these spatial patterns emerge from molecular interactions. Combining models with chromosome conformation data helps relate physical mechanisms to genome organization across scales.
