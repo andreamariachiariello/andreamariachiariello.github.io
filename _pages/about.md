@@ -6,7 +6,7 @@ redirect_from:
   - /about/
 ---
 
-I am Andrea Maria Chiariello, a theoretical physicist at the [University of Naples Federico II](https://www.fisica.unina.it/). My research combines statistical physics, computational modelling and biological data to investigate the organization of genomes and the dynamics of complex biological systems.
+I am Andrea Maria Chiariello, a theoretical physicist at the [University of Naples Federico II](https://www.fisica.unina.it/). My research combines statistical physics, computational modelling and experimental data to investigate biological systems, as genomes within cell nuclei, and physical processes relevant in cell biology, as phase-separation and membrane interactions. My research focuses also on development of mathematical and computational models to investigate dynamics of viral epidemics and organization of social systems.
 
 {% include section-head.html title="What I work on" target="areas" collapsible=false %}
 {% include research-overview.html %}
