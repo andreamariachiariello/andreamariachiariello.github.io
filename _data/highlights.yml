@@ -1,7 +1,7 @@
-- title: "West Nile virus outbreak in Italy modelled with the quantum Game of Life"
+- title: "General quantum game of life modelling of West Nile virus outbreak in Italy"
   theme: epidemics
-  url: https://arxiv.org/abs/2606.20489
-  meta: "arXiv:2606.20489 (preprint) (2026)"
+  url: https://doi.org/10.1016/j.chaos.2026.119612
+  meta: "Chaos, Solitons and Fractals (2027)"
   question: "Can cellular automata describe observed epidemic waves?"
 
 - title: "Accurate forecasting of the 2026 West Nile virus epidemic in Italy through mathematical modelling"
@@ -15,6 +15,12 @@
   url: https://doi.org/10.1038/s41540-026-00822-z
   meta: "npj Systems Biology and Applications (2026)"
   question: "How do different viral infections reshape large-scale genome organization?"
+
+- title: "Loss of structural specificity in 3D genome organization upon viral infection is predicted by polymer physics"
+  theme: disease
+  url: https://doi.org/10.1063/5.0243454
+  meta: "The Journal of Chemical Physics (2025)"
+  question: "How does SARS-CoV-2 viral infection impact chromatin single-cell structure?"
 
 - title: "Multiscale modelling of chromatin 4D organization in SARS-CoV-2 infected cells"
   theme: disease
